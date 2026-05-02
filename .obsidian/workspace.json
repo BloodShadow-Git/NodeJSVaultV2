@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "2da13ed635052c05",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce75bfe1b8ca9e75",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d6796661c0c8a032",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Содержание.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Содержание"
+            },
+            "group": "3939e8c29f3a3f7a"
+          }
+        ]
+      },
+      {
+        "id": "67bca1f9e2fd858b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "94cd3e2328470165",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Содержание.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Содержание"
+            },
+            "group": "3939e8c29f3a3f7a"
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0881774961389e20",
+    "type": "split",
+    "children": [
+      {
+        "id": "810c7e8a848e438b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "00144f6854763c60",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3948b26af49627a3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "52a857b92f0f161f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bdd10c455ba68173",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1ee6ea172e1c477",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cfd9c43cbe789b81",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Содержание.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Содержание"
+            }
+          },
+          {
+            "id": "0c547a8a2b89e813",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Содержание.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Содержание"
+            }
+          },
+          {
+            "id": "95762cf87185b37a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2d670e0683860f5d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "da62541b54089d4c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Содержание.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Содержание"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "94cd3e2328470165",
+  "lastOpenFiles": [
+    "Task1/Task1.md",
+    "Содержание.md",
+    "Task11/img1.png",
+    "Task11/Task11.md",
+    "Task11",
+    "Task10/img1.png",
+    "Task10/Task10.md",
+    "Task10",
+    "Task9/img1.png",
+    "Task9/Task9.md",
+    "Task9",
+    "Task8/img1.png",
+    "Task8/Task8.md",
+    "Task8",
+    "Task7/img1.png",
+    "Task7/Task7.md",
+    "Task7",
+    "Task6/img1.png",
+    "Task6/Task6.md",
+    "Task6",
+    "Task5/img1.png",
+    "Task5/Task5.md",
+    "Task5",
+    "Task4/img1.png",
+    "Task4/Task4.md",
+    "Task4",
+    "Task3/img1.png",
+    "Task3/Task3.md",
+    "Task3",
+    "Task2/img3.png",
+    "Task2/Task2.md",
+    "Task2",
+    "Task.md",
+    "Task 1/Task 1.md"
+  ]
+}
